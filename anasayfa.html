@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kültür Kafe | Anasayfa</title>
+    <link rel="stylesheet" href="anasayfa.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="nav-left">
+            <img src="uploads/www.png" alt="Kültür Kafe Logo" class="nav-logo" />
+            Kültür Kafe
+        </div>
+        <div class="nav-right">
+            <a href="anasayfa.html"><i class="fas fa-home"></i> Anasayfa</a>
+            <a href="menu.html"><i class="fa-solid fa-bars"></i> Menü</a>
+            <a href="organizasyon_takvimi.html"><i class="fa-solid fa-calendar-days"></i> Organizasyon Takvimi</a>
+            <a href="hakkimizda.html"><i class="fa-solid fa-comment"></i> Hakkımızda</a>
+            <a href="iletisim.html"><i class="fa-solid fa-phone"></i> İletişim</a>
+        </div>
+    </nav>
+
+    <!-- ANA İÇERİK -->
+    <div class="content">
+
+        <!-- BAŞLIK -->
+        <h1>Hoş Geldiniz</h1>
+
+        <div class="carousel-container">
+            <button class="nav-arrow left">&lsaquo;</button>
+            <div class="carousel-track">
+                <div class="card" data-index="0">
+                    <img src="uploads/kafe1.jpg" alt="Kültür Kafe iç mekan 1" />
+                </div>
+                <div class="card" data-index="1">
+                    <img src="uploads/kafe2.jpg" alt="Kültür Kafe iç mekan 2" />
+                </div>
+                <div class="card" data-index="2">
+                    <img src="uploads/kahve.jpg" alt="Lezzetli kahve" />
+                </div>
+                <div class="card" data-index="3">
+                    <img src="uploads/tatli.jpg" alt="Tatlı çeşitleri" />
+                </div>
+            </div>
+            <button class="nav-arrow right">&rsaquo;</button>
+        </div>
+
+        <div class="member-info">
+            <h2 class="member-name">Ahmet Yasin</h2>
+            <p class="member-role">Web Developer</p>
+        </div>
+
+       <div class="dots">
+  <div class="dot active" data-index="0"></div>
+  <div class="dot" data-index="1"></div>
+  <div class="dot" data-index="2"></div>
+  <div class="dot" data-index="3"></div>
+</div>
+
+
+    </div>
+
+    <!-- HARİTA -->
+    <section class="map-section">
+        <h2 style="text-align:center; margin-top: 50px;">Bizi Burada Bulabilirsiniz</h2>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12291.69710420142!2d30.1665553!3d40.5112346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14ca036ab5ed0415%3A0xe43f3b52bd2a6b71!2sPamukova%2C%20Sakarya!5e0!3m2!1str!2str!4v1690382348435!5m2!1str!2str" 
+                width="100%" 
+                height="400" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="text-align:center; color:#fff; background-color:#2c3e50; padding:30px; margin-top:60px;">
+        &copy; 2025 Kültür Kafe | Pamukova
+    </footer>
+
+    <script src="carousel.js"></script>
+
+</body>
+</html>

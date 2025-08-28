@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kültür kafe</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="anasayfa.css">
+</head>
+
+
+<body>
+
+    <nav>
+        <div class="nav-left">
+            <img src="uploads/www.png" alt="Logo" class="nav-logo">
+            Kültür Kafe
+        </div>
+        <div class="nav-right">
+            <a href="anasayfa.html"><i class="fas fa-home"></i> Anasayfa</a>
+            <a href="menu.html"><i class="fa-solid fa-bars"></i> Menü</a>
+            <a href="organizasyon_takvimi.html"><i class="fa-solid fa-calendar-days"></i> Organizasyon Takvimi</a>
+            <a href="hakkimizda.html"><i class="fa-solid fa-comment"></i> Hakkımızda</a>
+            <a href="iletisim.html"><i class="fa-solid fa-phone"></i> İletişim</a>
+        </div>
+    </nav>
+
+    <div class="content">
+        <h1>Pamukova Kültür Cafe</h1>
+
+
+        <section class="takvim" id="takvim">
+  <h2>Organizasyon Takvimi</h2>
+
+  <div class="takvim-kartlar">
+    <div class="etkinlik-karti">
+      <h3>29 Ağustos 2025</h3>
+      <p>Canlı Müzik Gecesi – Caz Grubu</p>
+    </div>
+    <div class="etkinlik-karti">
+      <h3>5 Eylül 2025</h3>
+      <p>Barbekü Partisi – Bahçe Alanı</p>
+    </div>
+    <div class="etkinlik-karti">
+      <h3>12 Eylül 2025</h3>
+      <p>Kahve Tadım Atölyesi – Başlangıç Seviyesi</p>
+    </div>
+    <div class="etkinlik-karti">
+      <h3>20 Eylül 2025</h3>
+      <p>Resim Sergisi Açılışı – Yerel Sanatçılar</p>
+    </div>
+  </div>
+
+
+  <div id="rezervasyonForm" style="display:none;">
+    <h3 id="secilenTarih"></h3>
+    <label for="saatSecimi">Saat Seçimi:</label>
+    <select id="saatSecimi">
+      <option value="10:00">10:00</option>
+      <option value="12:00">12:00</option>
+      <option value="14:00">14:00</option>
+      <option value="16:00">16:00</option>
+      <option value="18:00">18:00</option>
+    </select>
+
+    <label for="yerSecimi">Yer Seçimi:</label>
+    <select id="yerSecimi">
+      <option value="Bahçe Alanı">Bahçe Alanı</option>
+      <option value="Salon">Salon</option>
+      <option value="Teras">Teras</option>
+    </select>
+
+    <button onclick="rezervasyonKaydet()">Kaydet</button>
+  </div>
+</section>
+
+</section>
+
+
+      
+
+</body>
+
+</html>
